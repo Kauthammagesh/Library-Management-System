@@ -7,29 +7,29 @@ A console-based application designed to simplify library operations through effi
 
 Built using C programming, structures, pointers, and singly linked lists, this project demonstrates the practical implementation of fundamental programming concepts in a modular application.
 
-#### Key Features
+### Key Features
 
-Book Management:
+#### Book Management:
 
 Add, update, search, view, and delete book records.
 
-Book Issuing:
+#### Book Issuing:
 
 Issue books to registered users with unique transaction IDs.
 
-Book Returns:
+#### Book Returns:
 
 Process book returns and update available inventory.
 
-Issue Tracking:
+#### Issue Tracking:
 
 View issued books and track transaction details.
 
-Fine Calculation:
+#### Fine Calculation:
 
 Calculate fines based on overdue returns.
 
-Data Persistence:
+#### Data Persistence:
 
 Save and load book and issue records using file handling.
 

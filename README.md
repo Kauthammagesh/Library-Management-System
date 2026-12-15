@@ -7,7 +7,7 @@ A console-based application designed to simplify library operations through effi
 
 Built using C programming, structures, pointers, and singly linked lists, this project demonstrates the practical implementation of fundamental programming concepts in a modular application.
 
-<u>Key Features </u>
+### Key Features
 
 #### Book Management:
 

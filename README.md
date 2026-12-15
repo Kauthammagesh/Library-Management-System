@@ -33,27 +33,3 @@ Data Persistence:
 
 Save and load book and issue records using file handling.
 
-
-Project Structure
-
-Library-Management-System/
-│
-├── library.h
-├── main.c
-│
-├── book_add.c
-├── book_view.c
-├── book_search.c
-├── book_update.c
-├── book_delete.c
-│
-├── user_add.c
-│
-├── issue_book.c
-├── issue_view.c
-├── listofIssued_books.c
-├── return_book.c
-├── fine_cal.c
-│
-├── file_load.c
-└── file_save.c

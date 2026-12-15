@@ -1,5 +1,5 @@
 # Library-Management-System
-A C-based Library Management System for managing book records, tracking inventory, and performing essential library operations through a menu-driven interface.
+### A C-based Library Management System for managing book records, tracking inventory, and performing essential library operations through a menu-driven interface.
 
 A Menu-Driven Library Management Application Developed in C
 
@@ -7,7 +7,7 @@ A console-based application designed to simplify library operations through effi
 
 Built using C programming, structures, pointers, and singly linked lists, this project demonstrates the practical implementation of fundamental programming concepts in a modular application.
 
-Key Features
+#### Key Features
 
 Book Management:
 
